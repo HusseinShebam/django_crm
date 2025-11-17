@@ -75,7 +75,7 @@ WSGI_APPLICATION = 'dsrm.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'mysql.connector.django',
+        'ENGINE': 'django.db.backends.mysql',
         'NAME': 'elderco',
         'USER': 'root',
         'PASSWORD': 'root',
